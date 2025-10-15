@@ -6,7 +6,7 @@ export default function Home() {
         <header className="text-center mb-16">
           <h1 className="text-6xl md:text-8xl font-bold mb-4">Ryan Bolick</h1>
           <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 font-light">
-            Designer • Developer • Dreamer
+            Dreamer
           </p>
         </header>
 
